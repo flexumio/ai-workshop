@@ -1,0 +1,1 @@
+Never commit `.env` files, `secrets.*.json`, or any file that may contain credentials. Environment variables are managed via Google Cloud Secret Manager and pulled locally with `pnpm get-secrets:dev`.

@@ -1,0 +1,1 @@
+Never add a "Co-Authored-By" trailer or any AI attribution line to commit messages. This includes any variation like `Co-Authored-By: Claude ...` or `Co-authored-by: ...`. Commit messages should only contain the conventional commit message itself.
